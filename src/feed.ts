@@ -23,6 +23,13 @@ async function resolveMp3(relinker: string) {
   const res = await fetchT(relinker, { method: 'HEAD', redirect: 'follow' })
   let url = res.url
 
+  // HLS playlist (vodN-rai-it): the same file is served directly by creativemedia3
+  const hls = /\/podcastcdn\/(?<path>.*?\.mp\d)\/playlist\.m3u8/.exec(url)?.groups?.path
+  if (hls) {
+    const direct = format(MEDIA_URL_FULL, 3) + 'podcastcdn/' + hls
+    return (await isAlive(direct)) ? direct : url.split('?')[0]!
+  }
+
   if (!url.startsWith(MEDIA_URL)) {
     const { number, file } = PATTERN.exec(url)?.groups ?? {}
     if (!file) throw new Error(`Could not resolve ${url}`)
@@ -118,7 +125,11 @@ async function buildFeed(program: string) {
       date: new Date(item.date),
       enclosure: {
         url: item.mp3,
-        type: item.mp3.endsWith('3') ? 'audio/mpeg' : 'audio/mp4'
+        type: item.mp3.endsWith('.m3u8')
+          ? 'application/x-mpegURL'
+          : item.mp3.endsWith('3')
+            ? 'audio/mpeg'
+            : 'audio/mp4'
       }
     })
   }
