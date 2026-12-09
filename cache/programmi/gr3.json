@@ -1,27 +1,27 @@
 {
+  "ContentItem-0003b629-4a74-4dac-ba86-3f6c9b5e2e3a": {
+    "mp3": "https://creativemedia3-rai-it.akamaized.net/podcastcdn/Rai/audiocut/gr3_audiocut/31039756_1800.mp4",
+    "date": "2026-12-09T06:41:00.000Z",
+    "resolvedAt": 1796798666004
+  },
   "ContentItem-78cbc52a-6f26-4c6a-a15d-2f3e64c78378": {
-    "mp3": "https://creativemedia4-rai-it.akamaized.net/podcastcdn/Rai/audiocut/gr3_audiocut/31037974_1800.mp3",
+    "mp3": "https://creativemedia3-rai-it.akamaized.net/podcastcdn/Rai/audiocut/gr3_audiocut/31037974_1800.mp3",
     "date": "2026-12-08T18:39:00.000Z",
-    "resolvedAt": 1796798447494
+    "resolvedAt": 1796798667129
   },
   "ContentItem-f9f1790c-1573-4f1a-8d1c-5891064907e2": {
-    "mp3": "https://creativemedia3-rai-it.akamaized.net/podcastcdn/Rai/audiocut/gr3_audiocut/31036388_1800.mp3",
+    "mp3": "https://creativemedia4-rai-it.akamaized.net/podcastcdn/Rai/audiocut/gr3_audiocut/31036388_1800.mp3",
     "date": "2026-12-08T15:55:00.000Z",
-    "resolvedAt": 1796798447685
+    "resolvedAt": 1796798667392
   },
   "ContentItem-3e23e3dc-06e8-4625-ba7d-032657f392f3": {
-    "mp3": "https://creativemedia4-rai-it.akamaized.net/podcastcdn/Rai/audiocut/gr3_audiocut/31035521_1800.mp3",
+    "mp3": "https://creativemedia3-rai-it.akamaized.net/podcastcdn/Rai/audiocut/gr3_audiocut/31035521_1800.mp3",
     "date": "2026-12-08T13:11:00.000Z",
-    "resolvedAt": 1796798447890
+    "resolvedAt": 1796798667829
   },
   "ContentItem-fa6d0008-35b2-4388-96ee-046074a3bdd4": {
-    "mp3": "https://creativemedia3-rai-it.akamaized.net/podcastcdn/Rai/audiocut/gr3_audiocut/31032734_1800.mp3",
+    "mp3": "https://creativemedia4-rai-it.akamaized.net/podcastcdn/Rai/audiocut/gr3_audiocut/31032734_1800.mp3",
     "date": "2026-12-08T08:02:00.000Z",
-    "resolvedAt": 1796798448071
-  },
-  "ContentItem-b4f8a118-a480-471d-b4b7-99e9e43040d4": {
-    "mp3": "https://creativemedia3-rai-it.akamaized.net/podcastcdn/Rai/audiocut/gr3_audiocut/31032339_1800.mp3",
-    "date": "2026-12-08T06:41:00.000Z",
-    "resolvedAt": 1796798448254
+    "resolvedAt": 1796798668129
   }
 }
